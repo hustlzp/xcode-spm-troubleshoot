@@ -1,0 +1,4 @@
+interface:
+  display_name: "Xcode SPM Troubleshoot"
+  short_description: "Diagnose Xcode SwiftPM package stalls"
+  default_prompt: "Use $xcode-spm-troubleshoot to diagnose why Xcode is stuck resolving Swift packages."
